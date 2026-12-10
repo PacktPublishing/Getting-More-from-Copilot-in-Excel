@@ -1,0 +1,23 @@
+Chapter 2: Grounding analysis in workbooks and reference files
+Follow the chapter for mode changes, attachments and checks.
+
+1.
+Use october-context.txt for documented explanations and tblExpenses for October amounts. Draft a concise review in this chat. Start with total budget, actual and variance. Discuss categories with an absolute dollar variance of at least $2,000. Include amount, direction, documented cause, timestamp and a follow-up. Distinguish timing from recurring savings. Leave unsupported causes unresolved. First identify the file and reporting period you can read. Do not edit the workbook.
+
+2.
+Tighten the review to about 200 words in connected paragraphs. Keep all five categories, the total, the documented explanations and the open Freight question. Cite timestamps in parentheses and omit local file paths. Do not edit the workbook.
+
+3.
+Read staffing-planning-call.txt. List the approved assumptions for the January-March 2027 staffing forecast, with timestamps. Separately list open decisions. Do not build the workbook model yet.
+
+4.
+Build the approved January-March staffing expense forecast on Forecast. Put the assumptions in editable, clearly labeled cells with their source timestamps. Use live Excel formulas for monthly employee counts, salaries, employer costs, recruitment fees and totals. Include a quarter total. Exclude the unapproved pay rise and list it as an open decision. Preserve October and Report.
+
+5.
+Describe the layout and chart in report-design-reference.png. Identify the features we can reuse for an October expense review. Treat every amount and business explanation in the image as an example of presentation only, not as current facts. Do not edit yet.
+
+6.
+Build the October expense review on Report using the reference image's arrangement. Take all categories and amounts from tblExpenses and explanations from october-context.txt. Use linked Excel formulas and an editable Excel variance chart. Include a summary, category table and concise commentary. Preserve October and Forecast. Use a white background, charcoal text and restrained red accents. Do not copy September amounts or explanations from the image.
+
+7.
+Keep every formula, value, source note and sheet intact. Make formatting consistent with October: Arial, white backgrounds, charcoal headers with white text, restrained red titles, and light gray editable input cells instead of yellow. Apply that to Forecast and Report. On the Report chart, put amount labels outside the columns in charcoal with parentheses for negatives; avoid red text on gray bars. Keep the report compact and legible, with the chart beside the category table. Do not change any calculations or assumptions.

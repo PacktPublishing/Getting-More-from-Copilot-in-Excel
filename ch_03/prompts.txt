@@ -1,0 +1,11 @@
+Chapter 3: Personalizing Copilot with preferences and custom instructions
+Follow the chapter for mode changes, attachments and checks.
+
+1.
+Summarize June performance by product, including gross margin.
+
+2.
+For this answer only, give a detailed explanation of how you calculated gross margin for one product. Show its total Revenue, total COGS and the calculation. Explain why averaging the transaction margins would answer a different question. Do not change the workbook.
+
+3.
+Summarize June sales. Do not change the workbook.

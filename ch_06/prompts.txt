@@ -1,0 +1,17 @@
+Chapter 6: Extending skills with references, JSON, and scripts
+Follow the chapter for mode changes, attachments and checks.
+
+1.
+@variance-review-json Use tblLocationPnL on Data with references/policy.json and references/review-layout.json. Create the formula-based calculations and the Review worksheet. Before editing, identify the source table and both JSON files you can actually read. If a required file is inaccessible, stop and name it. Keep Data unchanged. Check the headers, row count, sorting, formats and documented drivers against the selected files.
+
+2.
+@variance-review-json Use the same Data table and the same references/policy.json, but apply references/manager-layout.json to a new Manager worksheet. Preserve Review. Show all material rows. Confirm whether both views contain the same eight rows and figures. Report any mismatch with the JSON layout.
+
+3.
+@variance-review-json Re-read references/manager-layout.json from the installed skill folder and apply its updated layout to the existing Manager worksheet. Keep references/policy.json unchanged. Preserve Data, Calculations and Review, and keep Manager's numeric formulas intact. Confirm that Manager uses the exact header from the JSON and still matches Review's eight rows and dollar amounts. If the updated file is inaccessible, stop and name it.
+
+4.
+@expense-check-python Check tblExpenses on Data using the bundled Python script. Create ExpenseCheck and keep Data unchanged. Confirm the script you executed and the number of expenses flagged. If you cannot execute Python or read the script, stop and tell me.
+
+5.
+@expense-check-python Run the same script again on the current tblExpenses. Update ExpenseCheck. Keep Data unchanged and tell me what changed in the results.

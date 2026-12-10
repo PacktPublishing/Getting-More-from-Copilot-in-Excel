@@ -1,0 +1,20 @@
+Chapter 7: Guiding and checking agentic work in Excel
+Follow the chapter for mode changes, attachments and checks.
+
+1.
+Using the sales table, explain the change from March to April 2023. First show the revenue totals and a short breakdown by product and region. Then give a neutral paragraph I could paste into an email. Use only the table; do not infer why customers or managers made decisions. Do not edit the workbook yet.
+
+2.
+Separate the $107 increase into total-volume and mix effects, with zero price effect because each product-region price is unchanged. Value the two additional total units at March's average revenue per unit. Treat the remaining change as the mix effect under that method. Show the calculation and check that the effects add to $107. Do not edit the workbook.
+
+3.
+Plan a monthly revenue and gross-margin summary by Region from raw_sales. Preserve the source. Use Excel formulas or PivotTables that I can inspect. Calculate margin percentage as total Margin divided by total Revenue, not the average of row percentages. Add a small Checks sheet comparing the summary's revenue, cost and margin totals with raw_sales. Explain the sheets you will create and how the result will update. Do not edit yet.
+
+4.
+Build the agreed monthly regional summary and Checks sheet. Preserve raw_sales. Use live calculations where planned, format amounts to two decimals and margin percentages to one decimal, and explain any step that requires refresh rather than recalculation.
+
+5.
+Add commission to the monthly regional summary: 2% of revenue below $3,000, or 3% of all revenue at or above $3,000. First add three checks for revenues 2999, 3000 and 3001, with expected commissions 59.98, 90.00 and 90.03. Then add Commission and Contribution after commission to the summary. Contribution is Margin minus Commission; do not call it net profit because other business costs are not included. Preserve the source and existing checks.
+
+6.
+Add a January 2027 revenue scenario by Region using each region's average revenue for October-December 2026. Keep it separate from actual results and label the method. Use formulas. Check that the total forecast equals the average of the three total monthly revenues. Do not describe this as evidence that the business will grow.

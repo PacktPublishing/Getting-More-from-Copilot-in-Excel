@@ -1,0 +1,23 @@
+Chapter 5: Creating and recording reusable skills
+Follow the chapter for mode changes, attachments and checks.
+
+1.
+Using the inputs on this sheet, run @unit-economics. Calculate customer acquisition cost, lifetime value, the lifetime-value-to-acquisition-cost ratio, and acquisition-cost payback. Use formulas linked to the input cells, explain the assumptions, and give a short interpretation. Preserve the inputs and reference sheets.
+
+2.
+Run @variance-commentary on P&L Variance. Use the installed skill and the current values, preserve the source sheet, and put the analysis on a new Variance Review sheet. Confirm that you can read the skill before proceeding.
+
+3.
+Keep the source sheets, calculations and strict thresholds unchanged. On Variance Review, stack budget comparisons, prior-month comparisons and commentary as separate readable sections, each no wider than six columns. Wrap text so it is visible without horizontal scrolling. Use a white background, charcoal headers with white text and restrained red headings; remove cream and yellow shading. Keep amounts numeric and calculations as formulas. Also fix the flag formulas: when a percentage is n/a, the dollar test must still work without applying ABS to that text. Use IF to guard the percentage calculation rather than AND(ISNUMBER(...),ABS(...)). Keep Customer success unflagged at exactly 5%.
+
+4.
+Keep the calculated comparisons, but remove causes that are not documented in the workbook. Where a cause is missing, say so and suggest one useful follow-up question. Do not change the source values or variance definitions.
+
+5.
+The added columns demonstrate a weekly order review. Open units must use the live table formula =[@Ordered]-[@Shipped]-[@Cancelled]. Cancelled units are no longer owed. Zero open units means no follow-up; negative balances need reconciliation. Questions must use the current Context rather than memorized customer names. A planned split delivery is not automatically a failure. Without due dates, do not label an order late. If context is missing, say it is not documented and ask a neutral question. Preserve all source values and the Excel table. Explain which parts belong in formulas and which involve interpreting the current context. Name the new skill net-order-review.
+
+6.
+@net-order-review Review tblOrders on Orders using the current values. Run the saved skill, including any bundled builder, and refresh the Review question column. Preserve the source values. Report total open units and explain any follow-up that changed.
+
+7.
+Match the new G4:H4 headers to the charcoal fill and white text in A4:F4. Give G5:H10 the same white background as the source rows and wrap the review questions so they are fully readable. Preserve all values, formulas, source formatting and the table. Change only the formatting of the two added columns; do not update the saved skill.
