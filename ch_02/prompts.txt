@@ -1,23 +1,44 @@
-Chapter 2: Grounding analysis in workbooks and reference files
-Follow the chapter for mode changes, attachments and checks.
+1. Investigate Travel (Chat only)
+Attach october-context.txt to the open starter workbook.
 
-1.
-Use october-context.txt for documented explanations and tblExpenses for October amounts. Draft a concise review in this chat. Start with total budget, actual and variance. Discuss categories with an absolute dollar variance of at least $2,000. Include amount, direction, documented cause, timestamp and a follow-up. Distinguish timing from recurring savings. Leave unsupported causes unresolved. First identify the file and reporting period you can read. Do not edit the workbook.
+How did our October travel expenses compare with the budget? Would you consider the difference a saving? Use tblExpenses for the figures and october-context.txt for the explanation.
 
-2.
-Tighten the review to about 200 words in connected paragraphs. Keep all five categories, the total, the documented explanations and the open Freight question. Cite timestamps in parentheses and omit local file paths. Do not edit the workbook.
+2. Review the month (Chat only)
+Stay in the same conversation. Refer to the meeting notes again.
 
-3.
+Prepare a short review of October’s expenses. Use tblExpenses for the figures and october-context.txt for the explanations. Start with total budget, actual spending, and variance. For each category at least $2,000 over or under budget, give the amount and direction, explain why, and cite the timestamp. If the notes don’t give a reason, say so.
+
+3. Prepare for the staff meeting (Chat only)
+Use the review you just checked.
+
+Turn the review into two short paragraphs for our staff meeting. Start with the overall result and cover all five categories. Keep the timestamps in parentheses. Explain which differences are due to timing and what we still need to find out about Freight.
+
+4. Separate decisions from proposals (Chat only)
+Start a new conversation and attach staffing-planning-call.txt.
+
 Read staffing-planning-call.txt. List the approved assumptions for the January-March 2027 staffing forecast, with timestamps. Separately list open decisions. Do not build the workbook model yet.
 
-4.
-Build the approved January-March staffing expense forecast on Forecast. Put the assumptions in editable, clearly labeled cells with their source timestamps. Use live Excel formulas for monthly employee counts, salaries, employer costs, recruitment fees and totals. Include a quarter total. Exclude the unapproved pay rise and list it as an open decision. Preserve October and Report.
+5. Build the staffing forecast (Allow editing)
+Continue with the approved assumptions.
 
-5.
-Describe the layout and chart in report-design-reference.png. Identify the features we can reuse for an October expense review. Treat every amount and business explanation in the image as an example of presentation only, not as current facts. Do not edit yet.
+Build the January-March 2027 staffing forecast on Forecast. Put the approved assumptions in labeled, editable cells with timestamps. Use Excel formulas for monthly headcount, salaries, employer costs, the recruitment fee, monthly totals and the quarter total. List the proposed raise as an open decision. Exclude it and any contractor costs. Leave October and Report unchanged.
 
-6.
-Build the October expense review on Report using the reference image's arrangement. Take all categories and amounts from tblExpenses and explanations from october-context.txt. Use linked Excel formulas and an editable Excel variance chart. Include a summary, category table and concise commentary. Preserve October and Forecast. Use a white background, charcoal text and restrained red accents. Do not copy September amounts or explanations from the image.
+6. Identify the design choices (Chat only)
+Start a new conversation and attach report-design-reference.png.
 
-7.
-Keep every formula, value, source note and sheet intact. Make formatting consistent with October: Arial, white backgrounds, charcoal headers with white text, restrained red titles, and light gray editable input cells instead of yellow. Apply that to Forecast and Report. On the Report chart, put amount labels outside the columns in charcoal with parentheses for negatives; avoid red text on gray bars. Keep the report compact and legible, with the chart beside the category table. Do not change any calculations or assumptions.
+We’re preparing an October expense review for a staff meeting. What would you reuse from the layout, typography and colors in report-design-reference.png? How does it make a negative variance easy to read? Treat September as a design example only. Leave the workbook unchanged.
+
+7. Choose the chart (Chat only)
+Add chart-chooser.pdf in the same conversation. If needed, paste the relevant rows.
+
+Which October categories were over or under budget, and by how much? Use tblExpenses for the figures and chart-chooser.pdf to recommend a chart. Compare your choice with one alternative. Explain where the categories, dollar amounts and zero line would go. Leave the workbook unchanged.
+
+8. Build the October report (Allow editing)
+Attach october-context.txt. Keep the design reference and chart chooser in the conversation.
+
+Build the October review on Report. Use all six categories in tblExpenses. Link the names, budgets and actuals with formulas. Calculate actual minus budget and show totals. Summarize how the overruns and underspending offset each other. Use only october-context.txt for explanations and timestamps. Flag unknowns and the next step for Freight. Borrow the September layout and styling only. Put the table and notes on the left and an editable horizontal bar chart on the right. Plot each variance from zero and exclude the total. Leave October and Forecast unchanged.
+
+9. Refine the chart if needed (Allow editing)
+Use this follow-up if the labels or styling need work.
+
+Format Report only. Use Arial on white, a red title (#CF3338) and white headings on charcoal (#1F2120). Keep the zero line visible. Use red bars to the right for overruns and gray bars (#525B60) to the left for underspending. Put category names at the far left, outside the plot. Put dark dollar labels beyond the bar ends, with parentheses for negatives. Keep the chart editable and preserve all data, formulas and notes.

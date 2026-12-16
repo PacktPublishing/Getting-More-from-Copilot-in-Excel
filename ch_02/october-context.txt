@@ -1,9 +1,9 @@
-October 2026 review meeting, 2026-11-03
-All businesses, events and people in this case are fictional.
+October 2026 expense review
+November 3, 2026
 
-02:10 Payroll: a hire began later than planned, creating a $6,000 underspend. This is timing, not an established recurring saving.
-04:25 Marketing: management approved an additional campaign. Its return has not yet been evaluated.
-06:05 Travel: a supplier visit moved from October to November. Do not describe this as a negotiated rate saving.
-07:50 Software: a one-time onboarding fee explains the $2,400 overrun.
-09:15 Freight: Operations must inspect the invoices. No cause is documented.
-09:50 Office supplies: no documented explanation is available.
+02:10 A late start date put payroll $6,000 under budget. No recurring savings are confirmed.
+04:25 Management approved an extra marketing campaign. Its return is still unknown.
+06:05 Travel costs fell because a supplier visit moved to November. No rate savings were reported.
+07:50 A one-time onboarding fee put software $2,400 over budget.
+09:15 Operations needs to check the freight invoices. The cause of the overrun is unknown.
+09:50 The office supplies variance remains unexplained.

@@ -1,15 +1,20 @@
-Staffing planning call - November 20, 2026
-Approved planning assumptions for January-March 2027, version 1
-All people, businesses and amounts are fictional teaching material. USD.
+Staffing planning call, November 20, 2026
+Q1 2027 forecast (USD)
 
-01:20 Operations: We enter January with eight full-time employees. All eight stay for the entire quarter. Each counts as one paid FTE. We have no planned departures.
+01:20 Operations
+We start January with eight full-time employees. All eight stay through March, each at one paid FTE.
 
-02:15 Finance: Use $6,000 monthly salary for each employee, including the new hires. Employer taxes and benefits are an additional 20% of salary expense. Apply that percentage to salaries only, not recruitment fees. These assumptions are approved for the base forecast.
+02:15 Finance
+All employees, including new hires, earn $6,000 a month. Add 20% of salary for employer taxes and benefits.
 
-03:40 Operations: Two additional full-time employees are approved to start February 1. They receive a full month of salary in February and March. No mid-month proration is needed. Before February, keep only the original eight employees in the forecast.
+03:40 Operations
+Two full-time hires will start February 1. Both receive full pay for February and March.
 
-04:50 Finance: There is one $3,000 recruitment fee for the two-person cohort, not $3,000 per person. Recognize it in the month they start. It is a one-time expense and is excluded from the employer-cost percentage.
+04:50 Finance
+Record one $3,000 recruitment fee for both hires in their start month. Exclude the fee from the 20% calculation.
 
-06:10 Operations: We discussed a possible 4% pay rise for March, but it has not been approved. Keep it out of the approved base forecast and identify it as an open decision. Do not assume we hired a contractor instead.
+06:10 Operations
+The proposed 4% March raise needs approval. List it as an open decision. Exclude the raise and any contractor costs from the forecast.
 
-07:00 Finance: Build a monthly staffing expense forecast for January, February and March 2027, with a quarter total. This is an expense forecast, not a cash-payment schedule. Keep approved assumptions in editable cells so we can inspect and change them.
+07:00 Finance
+Forecast monthly staffing expenses as incurred from January through March. Include a quarter total and keep the approved assumptions editable.
