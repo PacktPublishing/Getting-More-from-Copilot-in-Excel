@@ -1,24 +1,24 @@
 Chapter 7. Going further with Power Query and Python in Excel
 
-Choose each skill from Copilot in Excel. For a prompt starting with @, select the matching skill and enter the rest of the request once.
+For requests starting with @, choose the matching skill and enter the rest of the request once. For Python, you can send the text directly in Copilot if the skill is missing.
 
 
 1. Build the Power Query query in monthly-sales.xlsx
-Use the Get Data skill in Copilot. Select the skill from the menu, then send this text.
+Choose Get Data in Copilot. If prompted, confirm the source is CurrentWorkbook. Inspect Show preview, then choose Load data.
 
 Use Power Query to read the SalesExport table on Export in this workbook. Keep Store and Month as text, including leading zeros in Store. Unpivot all other columns into Category and Sales, including any new product columns added later. Keep zero sales. Set Sales to a numeric currency type. Name the query SalesByCategory and load it to a table on a new sheet. Leave Export intact. Tell me where to inspect the query. If you cannot create a refreshable query here, stop and tell me.
 
 
 2. Summarize body mass in penguins-python-skill.xlsx
-Use Allow editing with Analysis!B3 set to All.
+Use Allow editing with Analysis!B3 set to All. If python-in-excel is listed, select it. Otherwise send the request directly in Copilot.
 
-@python-in-excel Follow .Rules. On Analysis starting at A10, create a Python in Excel formula that reads the Penguins table and Analysis!B3 with xl(). For each species on the selected island, show the species, valid mass count, missing mass count, mean and median mass in grams, in that order. Include recorded masses even if sex is blank. Return Excel values with headers. Keep full precision and display the means and medians to one decimal place. Preserve the source, B3 and its dropdown. Identify the Python cell.
+Follow .Rules. On Analysis starting at A10, create a Python in Excel formula that reads the Penguins table and Analysis!B3 with xl(). For each species on the selected island, show the species, valid mass count, missing mass count, mean and median mass in grams, in that order. Include recorded masses even if sex is blank. Return Excel values with headers. Keep full precision and display the means and medians to one decimal place. Preserve the source, B3 and its dropdown. Identify the Python cell.
 
 
 3. Make the scatterplot
-Leave B3 set to All.
+Leave B3 set to All. Use the same route as for the summary.
 
-@python-in-excel On Analysis, put a Python scatterplot below the summary. Use body_mass_g on the horizontal axis and flipper_length_mm on the vertical axis. Read Penguins and Analysis!B3 with xl(). Follow .Rules for missing values, units and colors. Give each species a distinct, consistent color and marker shape. Include a legend, the island selection and the number of observations plotted. Identify the Python cell and leave the summary intact.
+On Analysis, put a Python scatterplot below the summary. Use body_mass_g on the horizontal axis and flipper_length_mm on the vertical axis. Read Penguins and Analysis!B3 with xl(). Follow .Rules for missing values, units and colors. Give each species a distinct, consistent color and marker shape. Include a legend, the island selection and the number of observations plotted. Identify the Python cell and leave the summary intact.
 
 
 4. Write an island brief
@@ -27,19 +27,27 @@ Install the island-brief folder as described in the chapter. Choose Dream and wa
 @island-brief Prepare the museum note for the current selection on Analysis. Check it against the source. Reply in chat only.
 
 
-5. Alternative if you cannot install the custom skill
+5. Write the note directly if island-brief is unavailable
 Use this in place of the preceding request.
 
 Read .Rules, Analysis!B3 and the current Python summary. Check the selected species counts and mean masses against the Penguins table. If they disagree, stop and explain. Otherwise write up to 80 words for museum visitors. Include the island, usable and missing mass counts, and the count and mean in grams for each species. Show one decimal place and limit your conclusions to this sample. Reply in chat only.
 
 
-6. Style the worksheet in a practice copy
-Set B3 back to All. Update .Rules!A14 as directed in the chapter and substitute a kit you can access.
+6. Check the kit before applying it
+In the practice copy, substitute the name of a kit you can access for [kit name].
 
-@brandkit Use [kit name] on Analysis only. Apply its heading font and colors to the title, section headings and summary headers. Preserve the Python formulas, spill area, number formats, source data, B3 and its dropdown. Leave the Python figure alone. Tell me which kit you used and which cells you formatted. If the kit is unavailable, stop.
+@brandkit Read the [kit name]. Tell me which colors it specifies, including hex codes, and whether it specifies a heading font. Leave the workbook unchanged. If you cannot access that kit, stop and tell me.
 
 
-7. Change the plot in Python
-Use the chapter's color swap in a practice copy or substitute three colors from your kit. Check All and Dream.
+7. Style the worksheet in a practice copy
+In the practice copy, replace .Rules!A14 with the following text before sending the prompt. Substitute your kit name in the prompt.
 
-@python-in-excel Edit only the plotting code on Analysis. Use #1F2120 for Adelie circles, #707070 for Chinstrap squares and #CF3338 for Gentoo diamonds. Assign these by species name. Keep the white background, axis labels, legend, count, island selector and missing-data rules. Preserve the summary. Tell me which Python cell you changed.
+Use the selected brand kit for headings on Analysis. Keep the background white, label axes with units and retain distinct marker shapes for species. Keep the current plot colors until I specify replacements.
+
+@brandkit Use [kit name] on Analysis only. Apply its heading font and colors to the title, section heading and summary headers. Make columns A:E wide enough for the headers. Preserve the Python formulas, spill area, number formats, source data, B3 and its dropdown. Keep the background white and leave the Python figure alone. Tell me which kit you used and which cells you formatted. If the kit is unavailable, stop.
+
+
+8. Change the plot in Python
+Return B3 to All. Use these three example colors or substitute your own. If you skipped Brandkit, first replace .Rules!A14 with the chapter instructions in the previous step. Test All and Dream.
+
+Edit only the plotting code on Analysis. Use #3D3935 for Adelie circles, #628EA9 for Chinstrap squares and #CF3338 for Gentoo diamonds. Assign these by species name. Keep the white background, axis labels, legend, count, island selector and missing-data rules. Preserve the summary. Tell me which Python cell you changed.
