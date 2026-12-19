@@ -18,6 +18,6 @@ Download the exercise files with **Code > Download ZIP** and extract the ZIP bef
 
 7. [Going further with Power Query and Python in Excel](ch_07/power-query-and-python/) uses a monthly sales export, Palmer Penguins and the island-brief skill.
 8. [Building interactive experiences with Copilot in Excel](ch_08/interactive-canvas/) uses a single-sheet Palmer Penguins workbook and canvas prompts.
-9. [Putting it together: a grounded management report](ch_09/) includes the sales and expense workbook, two monthly context documents and a worked example.
+9. [Putting it together: a grounded management report](ch_09/) includes a three-month sales and expense workbook, monthly review notes, a reusable briefing skill and a worked example.
 
 The earlier [dynamic workbook rules](ch_04/) and [regional reporting](ch_07/) exercises remain available at their original paths. For the current exercises, use the chapter links above.

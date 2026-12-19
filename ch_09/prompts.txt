@@ -1,20 +1,36 @@
-Chapter 9: Putting it together: a grounded management report
-Follow the chapter for mode changes, attachments and checks.
+Chapter 9. Putting it together: a grounded management report
 
-1.
-Plan a compact management report for October 2026 from tblSales and tblExpenses. Preserve the sources. Include signed returns in Revenue and COGS. Calculate gross profit, gross margin from totals, expense budget, actual expenses, expense variance and result after listed expenses. The last measure is gross profit minus all listed actual expenses; do not label it net income. Use visible Excel formulas and put the output on Report. Explain the layout and checks before editing.
+Work in a copy of management-report.xlsx. Copy only the request below each numbered heading. For @monthly-briefing, select the skill by name and type the rest once. If the skill is unavailable, paste the body of monthly-briefing/SKILL.md from the first # heading onward, followed by the request without its @ name. Use Chat only for this alternative.
 
-2.
-Build the October report on Report using the agreed definitions. Link the amounts to the source tables with formulas. Use a fixed October 2026 period reference for this column, so adding another month will not replace October. Add a compact expense table with Budget, Actual and Actual minus Budget. Keep a white background, readable labels and enough space for a short management note. Preserve the source sheets and current workbook colors.
+1. October. Allow editing. Start on Report.
+Follow .Rules and fill B6:B13 on Report for October. Use Excel formulas with the two source tables and the date in B5. I want to copy this column to the right for other months. Keep the existing labels and formats. Leave all other cells alone. Tell me how you handled the return.
 
-3.
-Draft a concise October management briefing from the checked Report figures. State revenue, gross margin, expense variance and result after listed expenses. Use october-context.docx for documented expense explanations and cite its timestamps. Discuss categories whose absolute variance is greater than $2,000 or whose absolute percentage variance is greater than 10%. Distinguish timing differences from recurring savings. Leave unsupported causes unresolved. Do not edit the workbook yet.
+2. October. Chat only. Attach october-context.docx.
+Use Report for the October 2026 figures and october-context.docx for explanations. If you can't read either source, stop and tell me. Give management a short briefing with revenue, gross margin, actual expenses, the amount over or under budget and the result after listed expenses. Explain the expenses marked Discuss, citing the meeting times. Distinguish timing differences from ongoing savings. Identify unanswered questions and reconcile the items discussed to the full variance. Reply in chat.
 
-4.
-Add November 2026 to Report beside October using the same calculation definitions and live formulas. Preserve October and both source tables. Include every November expense in the totals. Show Training separately: its budget is zero, so do not calculate an ordinary variance percentage by dividing by zero. Check the figures before writing the November briefing.
+3. November. New chat. Attach november-context.docx and select monthly-briefing.
+@monthly-briefing Prepare the November 2026 briefing using the attached notes.
 
-5.
-Add a column chart comparing gross profit with actual expenses for October and November, linked to the checked Report cells. Use a zero baseline and clear month and dollar labels. Keep the report table visible. Preserve the current workbook colors.
+4. Follow-up. Chat only. Attach both october-context.docx and november-context.docx.
+My manager would like to say the extra October campaign paid for itself in November. Check that statement against Report and both attached reviews. Which figures can I substantiate? What else would I need to know? Leave the workbook unchanged.
 
-6.
-Draft a concise November management briefing from the checked Report figures and november-context.docx. State revenue, gross margin, expense variance and result after listed expenses, and reconcile the change from October. Discuss categories whose absolute variance is greater than $2,000 OR whose absolute percentage variance is greater than 10%. Also discuss the unbudgeted Training item separately, without dividing by zero. Use the November notes for explanations, cite their decision references, and leave unsupported causes unresolved. Do not reuse October's explanations unless the November evidence supports them. Do not edit yet.
+5. December. Allow editing. Build the chart after copying the November formulas to column D.
+Add an editable clustered column chart below row 17 on Report. Use B5:D5 for the months, B8:D8 for Gross profit and B11:D11 for Actual expenses. Link both series to those cells. Start the dollar axis at zero. Use charcoal for gross profit and red for expenses on white. Keep the worksheet data and formulas intact.
+
+6. December. New chat. Attach december-context.docx. Start with Control!D7 at 10%.
+@monthly-briefing Prepare the December 2026 briefing using the attached notes.
+
+7. December again. New chat. Reattach december-context.docx after changing only Control!D7 to 20%.
+@monthly-briefing Prepare the December 2026 briefing using the attached notes.
+
+October fallback formulas for Report
+Paste one formula per cell beginning in B6. The eight lines are in row order. Use Ctrl+C and Ctrl+V to copy B6:B13 to C6 and later C6:C13 to D6. Keep the date headings in row 5.
+
+=SUMIFS(tblSales[Revenue],tblSales[Period],B$5)
+=SUMIFS(tblSales[COGS],tblSales[Period],B$5)
+=B6-B7
+=IF(B6=0,"n.a.",B8/B6)
+=SUMIFS(tblExpenses[Budget],tblExpenses[Period],B$5)
+=SUMIFS(tblExpenses[Actual],tblExpenses[Period],B$5)
+=B11-B10
+=B8-B11
