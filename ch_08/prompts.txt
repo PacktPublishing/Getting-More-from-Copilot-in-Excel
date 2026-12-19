@@ -1,23 +1,22 @@
-For Chapter 8, open interactive-canvas/practice-prompts.txt.
-The requests below are for the management report in Chapter 9.
+Chapter 8    Building interactive experiences with Copilot
 
-Chapter 9: Putting it together: a grounded management report
-Follow the chapter for mode changes, attachments and checks.
+1. Build the field guide
+@interactive-canvas Build a Penguin Field Guide from the Penguins table. Let me filter by species and island and reset both filters. Show the count of observations, the number with a body mass and the average mass in grams to one decimal place. Compare the species in bar charts. Plot body mass against flipper length with a different symbol for each species. Keep the canvas connected to the table and leave the worksheet unchanged.
 
-1.
-Plan a compact management report for October 2026 from tblSales and tblExpenses. Preserve the sources. Include signed returns in Revenue and COGS. Calculate gross profit, gross margin from totals, expense budget, actual expenses, expense variance and result after listed expenses. The last measure is gross profit minus all listed actual expenses; do not label it net income. Use visible Excel formulas and put the output on Report. Explain the layout and checks before editing.
+2. Add a slider
+Add a slider above the scatterplot for minimum body mass, in 100 g increments. As I move it, highlight the penguins at or above that mass and fade the others. Show how many meet the cutoff by species. Keep the axes fixed and the rest of the dashboard as is.
 
-2.
-Build the October report on Report using the agreed definitions. Link the amounts to the source tables with formulas. Use a fixed October 2026 period reference for this column, so adding another month will not replace October. Add a compact expense table with Budget, Actual and Actual minus Budget. Keep a white background, readable labels and enough space for a short management note. Preserve the source sheets and current workbook colors.
+3. Attach overview.png to ground the design
+Use the screenshot as a design reference. Put the average in the middle and use horizontal bars with data labels for counts and average mass by species. Keep the mass scale at 0 to 6,000 g across islands. Use the Penguins table for the data. Keep the filters, scatterplot and slider.
 
-3.
-Draft a concise October management briefing from the checked Report figures. State revenue, gross margin, expense variance and result after listed expenses. Use october-context.docx for documented expense explanations and cite its timestamps. Discuss categories whose absolute variance is greater than $2,000 or whose absolute percentage variance is greater than 10%. Distinguish timing differences from recurring savings. Leave unsupported causes unresolved. Do not edit the workbook yet.
+4. Switch between the scatterplot and table
+Add Chart and Table buttons above the scatterplot, along the lines of the views at https://ourworldindata.org/redesigning-our-interactive-data-visualizations. Let me click a species bar to select that species. In Table, list the penguins at or above the slider setting by species, island, flipper length and body mass. Keep my selections when switching views. Use only the Penguins table for data.
 
-4.
-Add November 2026 to Report beside October using the same calculation definitions and live formulas. Preserve October and both source tables. Include every November expense in the totals. Show Training separately: its budget is zero, so do not calculate an ordinary variance percentage by dividing by zero. Check the figures before writing the November briefing.
+5. Identify the formatting in your brand kit (optional)
+@brandkit Find the Stringfest Analytics brand kit. Which font and colors would you use for the title, text and controls in the Penguin Field Guide? If the kit isn’t available, let me know. Leave the workbook as is.
 
-5.
-Add a column chart comparing gross profit with actual expenses for October and November, linked to the checked Report cells. Use a zero baseline and clear month and dollar labels. Keep the report table visible. Preserve the current workbook colors.
+6. Apply the colors to the canvas
+Apply the red and charcoal from the kit to the Penguin Field Guide canvas. Use red for the selected Chart or Table button and underline its label. Use Segoe UI throughout. Keep the charts, data and controls in place and leave the worksheet alone.
 
-6.
-Draft a concise November management briefing from the checked Report figures and november-context.docx. State revenue, gross margin, expense variance and result after listed expenses, and reconcile the change from October. Discuss categories whose absolute variance is greater than $2,000 OR whose absolute percentage variance is greater than 10%. Also discuss the unbudgeted Training item separately, without dividing by zero. Use the November notes for explanations, cite their decision references, and leave unsupported causes unresolved. Do not reuse October's explanations unless the November evidence supports them. Do not edit yet.
+7. Try Copilot Code with the workbook and a screenshot (optional)
+Use the attached Penguins table and screenshot to build a mobile-friendly version of this dashboard. Let me filter by species and island, adjust the minimum body mass and switch between the scatterplot and the matching records.

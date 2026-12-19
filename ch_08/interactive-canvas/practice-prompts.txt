@@ -1,26 +1,22 @@
-CREATE THE CANVAS
+Chapter 8    Building interactive experiences with Copilot
 
-@interactive-canvas Create an interactive dashboard called "Penguin Field Guide" from the Penguins Excel table for a beginner exploring how penguin species differ in size. Keep it connected to the table and leave the source data unchanged.
+1. Build the field guide
+@interactive-canvas Build a Penguin Field Guide from the Penguins table. Let me filter by species and island and reset both filters. Show the count of observations, the number with a body mass and the average mass in grams to one decimal place. Compare the species in bar charts. Plot body mass against flipper length with a different symbol for each species. Keep the canvas connected to the table and leave the worksheet unchanged.
 
-Show cards for observation count, average body mass in grams, and the number of nonblank body-mass measurements. Add a species-count bar chart, average body mass by species, and a scatterplot of flipper length (mm) versus body mass (g), distinguished by species.
+2. Add a slider
+Add a slider above the scatterplot for minimum body mass, in 100 g increments. As I move it, highlight the penguins at or above that mass and fade the others. Show how many meet the cutoff by species. Keep the axes fixed and the rest of the dashboard as is.
 
-Add species and island filters and a Reset filters button; all cards and charts must use the same filtered rows. Count every row as an observation. Exclude missing measurements only from calculations or plots that need them; never treat blanks as zero. Show the sample size and units, and a clear message for an empty result.
+3. Attach overview.png to ground the design
+Use the screenshot as a design reference. Put the average in the middle and use horizontal bars with data labels for counts and average mass by species. Keep the mass scale at 0 to 6,000 g across islands. Use the Penguins table for the data. Keep the filters, scatterplot and slider.
 
-Use a white background (#FFFFFF), red (#CF3338), charcoal (#1F2120), gray, and readable Arial text. Keep the layout uncluttered. Do not invent a logo, add decorative arrows, or make causal claims.
+4. Switch between the scatterplot and table
+Add Chart and Table buttons above the scatterplot, along the lines of the views at https://ourworldindata.org/redesigning-our-interactive-data-visualizations. Let me click a species bar to select that species. In Table, list the penguins at or above the slider setting by species, island, flipper length and body mass. Keep my selections when switching views. Use only the Penguins table for data.
 
-MAKE ONE TARGETED REVISION
+5. Identify the formatting in your brand kit (optional)
+@brandkit Find the Stringfest Analytics brand kit. Which font and colors would you use for the title, text and controls in the Penguin Field Guide? If the kit isn’t available, let me know. Leave the workbook as is.
 
-In the existing Penguin Field Guide canvas, change the average-body-mass card heading to "Mean body mass (g)". Keep the calculations, filters, source data, and other layout elements unchanged. Report what changed.
+6. Apply the colors to the canvas
+Apply the red and charcoal from the kit to the Penguin Field Guide canvas. Use red for the selected Chart or Table button and underline its label. Use Segoe UI throughout. Keep the charts, data and controls in place and leave the worksheet alone.
 
-CHECK THE CALCULATIONS
-
-Explain which rows and columns feed each dashboard metric and how missing values and filters are handled. Put the full-data observation count, nonblank body-mass count, and mean body mass in ordinary worksheet cells using Excel formulas that reference the Penguins table. Keep the source data unchanged.
-
-Independent formulas to enter in unused worksheet cells:
-=ROWS(Penguins[species])
-=COUNT(Penguins[body_mass_g])
-=AVERAGE(Penguins[body_mass_g])
-=COUNTIF(Penguins[species],"Gentoo")
-=AVERAGEIF(Penguins[species],"Gentoo",Penguins[body_mass_g])
-
-Read the article for the checks to perform on the generated result. An explanation from Copilot does not replace checking the actual numbers.
+7. Try Copilot Code with the workbook and a screenshot (optional)
+Use the attached Penguins table and screenshot to build a mobile-friendly version of this dashboard. Let me filter by species and island, adjust the minimum body mass and switch between the scatterplot and the matching records.
