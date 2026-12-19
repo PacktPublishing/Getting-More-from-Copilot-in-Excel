@@ -1,0 +1,7 @@
+Chapter 4. Skills part 1 (premade skills)
+
+1. Open copilot-skills.xlsx and select Unit Economics.
+Using the inputs on this sheet, run @unit-economics. Calculate customer acquisition cost, lifetime value, the lifetime-value-to-acquisition-cost ratio, and acquisition-cost payback. Use formulas linked to the input cells, explain the assumptions, and give a short interpretation. Preserve the inputs and reference sheets.
+
+2. Open quarterly-sales.xlsx and select raw_sales.
+@variance-analysis Compare total Revenue in Q2 2026 with Q1 2026 using the raw_sales table. Show the two totals, the dollar change and the percentage change from Q1. Break down the dollar change by Region and check that the regional changes add to the overall change. Preserve the source. Separate what we can calculate from any explanations we would have to investigate.

@@ -1,0 +1,43 @@
+Chapter 1. Understanding Copilot and prompting it well
+Open workshop-bookings.xlsx on Sessions. Copy the request below each heading.
+
+1. Chat only. Look at the booking rates.
+Using the Sessions table, identify the workshop and location with the highest booked percentage, and calculate the overall booked percentage. Explain both calculations in three short sentences. Do not change the workbook or show file paths.
+
+2. Chat only. Continue in the same conversation.
+Rewrite that as a short update for the workshop organizer. Include the overall booking rate and the fullest session. Describe the current bookings without guessing why people chose a particular workshop. Do not edit the workbook.
+
+3. Plan. Review the proposed summary.
+Plan a simple booking summary on this sheet. Add a Booked % column to the Sessions table using Booked divided by Seats, plus a small summary to the right showing total Seats, total Booked, and overall Booked %. Use formulas, and calculate the overall percentage from the totals. Preserve the existing data. Show me the plan before making changes.
+
+4. Plan. Adjust the spacing before selecting Proceed.
+Leave one blank column between the Sessions table and the summary on its right.
+
+5. Allow editing. Format the percentages.
+Format the Booked % column in Sessions and the overall Booked % in the summary to one decimal place, like 90.0%. Keep the existing values and formulas.
+
+6. Allow editing. Add one booking.
+In the Sessions table, change Booked for Excel in Cleveland from 18 to 19. Leave Seats at 20 and keep the other sessions as they are.
+
+7. Only if the total still reads 90 after the change.
+D2 now shows 19, but total Booked still shows 90. Check whether the summary includes the Excel in Cleveland row.
+
+8. Allow editing. Restore the original booking.
+In the Sessions table, change Booked for Excel in Cleveland from 19 back to 18. Leave Seats at 20 and keep the other sessions as they are.
+
+9. Chat only. Request a workshop update.
+Write a booking update for the workshop organizers.
+
+10. Give one example.
+Write one sentence per row of Sessions for the workshop organizers. For example, write "Excel in Cleveland has 18 of 20 seats booked (90.0%)." Use the workshop, location, and figures from each row, and show booking rates to one decimal place.
+
+11. Include both examples in this request.
+Revise the update. Add an availability note when two or fewer seats remain. Follow the examples below, using the current figures from Sessions for every workshop.
+Excel in Cleveland has 18 of 20 seats booked (90.0%). Only 2 seats remain.
+Power Query in Cleveland has 12 of 15 seats booked (80.0%).
+
+12. Only if the response makes an unsupported claim about booking speed.
+Say which location has the higher booking rate today. Leave out claims about how quickly the bookings came in.
+
+13. Save the resulting instruction and test it in a fresh chat on a separate copy.
+Write a reusable instruction for next week's workshop update. Name the source table and columns, show the sentence pattern, and include the two-seat alert. Tell Copilot to read fresh figures from each row and avoid claims about booking speed when it has no dates. Make the instruction usable in a new chat with next week's workbook.

@@ -1,0 +1,38 @@
+Python in Excel fallback for penguins-python-skill.xlsx
+
+Use only if you have Python in Excel and need to build a missing result yourself. On Analysis, keep B3 and the source table intact. Start with an empty output area. Choose Formulas > Insert Python in the indicated cell. Copy only the code between the instructions, then press Ctrl+Enter in Excel for Windows.
+
+A10  |  Set Python Output to Excel Value. Leave A10:E13 clear.
+
+import pandas as pd
+import numpy as np
+df = xl("Penguins[#All]", headers=True)
+island = xl("Analysis!B3")
+selected = df if island == "All" else df.loc[df["island"] == island]
+rows = [["Species", "Valid observations", "Excluded observations", "Mean body mass (g)", "Median body mass (g)"]]
+for species, group in selected.groupby("species", sort=True):
+    mass = pd.to_numeric(group["body_mass_g"], errors="raise").dropna()
+    rows.append([species, len(mass), len(group) - len(mass), mass.mean(), mass.median()])
+np.array(rows, dtype=object)
+
+A20  |  Use Python Object for the figure. Open the image card to view it.
+This cell reads the data and B3 independently of A10.
+
+import pandas as pd
+import matplotlib.pyplot as plt
+data = xl("Penguins[#All]", headers=True)
+place = xl("Analysis!B3")
+if place != "All":
+    data = data.loc[data["island"] == place]
+points = data.replace("", pd.NA).dropna(subset=["species", "body_mass_g", "flipper_length_mm"])
+styles = {"Adelie": ("#CF3338", "o"), "Chinstrap": ("#707070", "s"), "Gentoo": ("#1F2120", "D")}
+fig, ax = plt.subplots(figsize=(9, 5.5), facecolor="white", constrained_layout=True)
+ax.set_facecolor("white")
+for species, group in points.groupby("species", sort=True):
+    color, marker = styles[species]
+    ax.scatter(group["body_mass_g"], group["flipper_length_mm"], label=species, color=color, marker=marker, alpha=0.75, edgecolors="white", linewidths=0.4)
+ax.set_xlabel("Body mass (g)")
+ax.set_ylabel("Flipper length (mm)")
+ax.set_title(f"Flipper length and body mass on {place} (n = {len(points)})" if place != "All" else f"Flipper length and body mass, all islands (n = {len(points)})")
+ax.legend(title="Species")
+fig

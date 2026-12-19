@@ -1,5 +1,7 @@
-# Chapter 4: Writing workbook rules and business instructions
+# Chapter 4. Skills part 1 (premade skills)
 
-Start with dynamic-rules-expense-review.xlsx. Work in a copy and follow the matching chapter. All practice businesses, events and amounts are fictional.
+Start with the [premade skills practice files](premade-skills/) for the unit economics and quarterly sales examples. Open the workbook for the skill you want to try and use the [matching prompts](premade-skills/prompts.txt).
 
-prompts.txt contains the chapter's copy-ready Copilot requests. Feature access and labels may vary. If a local workbook cannot be read, save a practice copy to OneDrive or SharePoint and start a fresh conversation.
+## Workbook rules example
+
+The [expense workbook](dynamic-rules-expense-review.xlsx) and [rules prompts](prompts.txt) remain here for readers following the earlier workbook rules exercise. Try changing Control!B2 and running the same request again.
