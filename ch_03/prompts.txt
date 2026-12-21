@@ -42,7 +42,9 @@ Prepare the June meeting brief using the workbook rules.
 
 Change Review!B1 to Sales, check A16 and repeat prompt 7 in Allow editing.
 
-9. Power Query | Import review-rules.txt into .Rules at A18 as described in the chapter. Repeat prompt 7 in Allow editing. Replace only the last line in your working copy of review-rules.txt with the following sentence
+9. Power Query | Import review-rules.txt and select Transform Data. Keep each line in a single column. If Meeting rules appears in row 1 under Column1, select Home > Use First Row as Headers. If Meeting rules is already the heading, skip that step. Check for two rows of instructions.
+
+Load the table at A18 on the visible .Rules worksheet. Copilot reads workbook rules only from column A. Check that A18 contains the heading and A19 and A20 contain the two instructions. Repeat prompt 7 in Allow editing. Replace only the last line in your working copy of review-rules.txt with the following sentence
 
 Show revenue and the leading region by revenue for each product in the brief.
 
