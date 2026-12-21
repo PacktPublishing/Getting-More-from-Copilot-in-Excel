@@ -6,7 +6,7 @@ Download the exercise files with **Code > Download ZIP** and extract the ZIP bef
 
 1. [Understanding Copilot and prompting it well](ch_01/) uses workshop bookings and the Sessions table.
 2. [Grounding analysis in workbooks and reference files](ch_02/) includes the expense workbook, two sets of meeting notes, a layout example and a chart guide.
-3. [Personalizing Copilot with preferences and custom instructions](ch_03/) uses coffee sales and workbook rules.
+3. [Customizing Copilot with personal preferences and workbook rules](ch_03/) uses coffee sales, formula-driven workbook rules and a Power Query refresh.
 
 ## Part 2. Building reusable skills
 

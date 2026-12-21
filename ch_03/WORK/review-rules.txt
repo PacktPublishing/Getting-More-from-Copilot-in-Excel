@@ -1,0 +1,3 @@
+Meeting rules
+Use the heading Sales highlights for the meeting brief.
+Show revenue and units sold for each product in the brief.

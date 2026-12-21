@@ -1,11 +1,55 @@
-Chapter 3: Personalizing Copilot with preferences and custom instructions
-Follow the chapter for mode changes, attachments and checks.
+Chapter 3. Customizing Copilot with personal preferences and workbook rules
 
-1.
+Copy just the lines below each label. Enter the formulas and rules in Excel, and send the prompts to Copilot. Follow the chapter for the order of the exercises.
+
+1. Chat only | Ask once before saving your preferences and again in a new chat afterward
+
+How did June sales break down by region? Reply in chat only. Leave the workbook unchanged.
+
+2. Personalization | Save a copy of your existing preferences first
+
+Start every analysis with a short summary of key takeaways before detailed tables.
+Show currency in whole dollars with thousands separators.
+Keep explanations brief.
+
+3. Chat only | Follow up on the regional summary
+
+For this answer only, walk me through how you arrived at the sales total for the Southeast. Leave the workbook unchanged.
+
+4. Allow editing | Use after revealing the worksheet in Working with workbook rules
+
 Summarize June performance by product, including gross margin.
 
-2.
-For this answer only, give a detailed explanation of how you calculated gross margin for one product. Show its total Revenue, total COGS and the calculation. Explain why averaging the transaction margins would answer a different question. Do not change the workbook.
+5. Chat only | Check the Dashboard calculation
 
-3.
-Summarize June sales. Do not change the workbook.
+Which table did you use for the June summary and how did you calculate gross margin by product? Reply in chat only. Leave the workbook unchanged.
+
+6. Excel | Add Review with Number of products in A2 and 3 in B2. Enter this formula in .Rules!A14
+
+="For the meeting brief include the top "&Review!B2&" products by June revenue."
+
+Excel | Enter this instruction in .Rules!A15
+
+Replace the brief on Review at A4. Keep rows 1 and 2 and all other sheets intact.
+
+7. Allow editing | Run on Review. Change B2 to 2, inspect A14, then repeat this prompt
+
+Prepare the June meeting brief using the workbook rules.
+
+8. Excel | Enter Audience in Review!A1 and Finance in B1. Enter this formula in .Rules!A16
+
+=IF(Review!B1="Finance","Show margin. Omit revenue share.","Show revenue share. Omit margin.")
+
+Change Review!B1 to Sales, check A16 and repeat prompt 7 in Allow editing.
+
+9. Power Query | Import review-rules.txt into .Rules at A18 as described in the chapter. Repeat prompt 7 in Allow editing. Replace only the last line in your working copy of review-rules.txt with the following sentence
+
+Show revenue and the leading region by revenue for each product in the brief.
+
+Save the text file, refresh the query and check A20. Repeat prompt 7 in Allow editing.
+
+10. Try it yourself | Set Review!B2 to 4 and B1 to Finance. Repeat prompt 7 in Allow editing, then switch to Chat only for this follow-up
+
+For this answer only, explain how you identified the leading region for each product in the brief. Leave the workbook unchanged.
+
+Restore the personal preferences you want to keep.
