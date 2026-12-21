@@ -50,8 +50,4 @@ Show revenue and the leading region by revenue for each product in the brief.
 
 Save the text file, refresh the query and check A20. Repeat prompt 7 in Allow editing.
 
-10. Try it yourself | Set Review!B2 to 4 and B1 to Finance. Repeat prompt 7 in Allow editing, then switch to Chat only for this follow-up
-
-For this answer only, explain how you identified the leading region for each product in the brief. Leave the workbook unchanged.
-
 Restore the personal preferences you want to keep.
