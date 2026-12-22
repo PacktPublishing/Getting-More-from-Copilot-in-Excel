@@ -1,6 +1,6 @@
 # Birch Systems brand kit
 
-Birch Systems is the fictional subscription business in Chapter 4. Use these assets to create your own personal kit in Microsoft 365 Copilot. The ZIP contains a logo and these instructions. Extract it before starting.
+Birch Systems is the fictional subscription business in Chapter 4. Extract the ZIP before you start. It contains the logo, these instructions and a screenshot of the completed kit in Microsoft 365 Copilot.
 
 ## Build the kit
 
@@ -15,6 +15,14 @@ Birch Systems is the fictional subscription business in Chapter 4. Use these ass
 | Spruce | `#123B47` | Title band and table headings with white text |
 | Lake | `#007D78` | Revenue columns |
 | Amber | `#E9A537` | Logo accent |
+
+## Compare your kit with the example
+
+Open **Overview** and scroll to the three cards shown below. Look for the Birch Systems logo, one color palette and Aptos as the heading font. If you only see Spruce and Lake, open **Colors** to check that Amber is in the same palette.
+
+![Birch Systems in Microsoft 365 Copilot. The Logos card shows the company logo, Colors previews Spruce and Lake, and Fonts shows Aptos as the heading font.](birch-systems-overview.png)
+
+*Birch Systems brand kit in Microsoft 365 Copilot.*
 
 ## Check it in Excel
 
