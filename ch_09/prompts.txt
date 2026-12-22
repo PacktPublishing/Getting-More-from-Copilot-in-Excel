@@ -15,7 +15,7 @@ Use Report for the October 2026 figures and october-context.docx for explanation
 My manager would like to say the extra October campaign paid for itself in November. Check that statement against Report and both attached reviews. Which figures can I substantiate? What else would I need to know? Leave the workbook unchanged.
 
 5. December. Allow editing. Build the chart after copying the November formulas to column D.
-Add an editable clustered column chart below row 17 on Report. Use B5:D5 for the months, B8:D8 for Gross profit and B11:D11 for Actual expenses. Link both series to those cells. Start the dollar axis at zero. Use charcoal for gross profit and red for expenses on white. Keep the worksheet data and formulas intact.
+Add an editable clustered column chart below row 17 on Report. Use B5:D5 for the months, B8:D8 for Gross profit and B11:D11 for Actual expenses. Link both series to those cells. Start the dollar axis at zero. Use charcoal for gross profit and blue for expenses on white. Keep the worksheet data and formulas intact.
 
 6. December. New chat. Attach december-context.docx. Start with Control!D7 at 10%.
 @monthly-briefing Prepare the December 2026 briefing using the attached notes.
