@@ -1,6 +1,6 @@
-# Chapter 4. Skills part 1 (premade skills)
+# Chapter 4. Using built-in skills in Copilot for Excel
 
-Start with the [premade skills practice files](premade-skills/) for the unit economics and quarterly sales examples. Open the workbook for the skill you want to try and use the [matching prompts](premade-skills/prompts.txt).
+Start with [the Chapter 4 guide](premade-skills/) for the [eight prompts](premade-skills/prompts.txt), [sales report](premade-skills/sales-report.xlsx) and [Birch Systems kit](premade-skills/birch-systems/).
 
 ## Workbook rules example
 

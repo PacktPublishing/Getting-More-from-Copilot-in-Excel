@@ -10,7 +10,7 @@ Download the exercise files with **Code > Download ZIP** and extract the ZIP bef
 
 ## Part 2. Building reusable skills
 
-4. [Skills part 1 (premade skills)](ch_04/premade-skills/) covers unit economics and quarterly sales.
+4. [Using built-in skills in Copilot for Excel](ch_04/premade-skills/) covers unit economics, brand kits, chart design and regional sales variances.
 5. [Creating and recording reusable skills](ch_05/) uses orders, a profit and loss statement and custom skills.
 6. [Extending skills with references, assets and JSON](ch_06/) includes the restaurant data, policy and layout files, and a separate expense check.
 

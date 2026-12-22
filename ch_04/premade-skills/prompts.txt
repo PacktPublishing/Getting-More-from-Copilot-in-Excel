@@ -1,7 +1,27 @@
-Chapter 4. Skills part 1 (premade skills)
+Chapter 4. Using built-in skills in Copilot for Excel
 
-1. Open copilot-skills.xlsx and select Unit Economics.
-Using the inputs on this sheet, run @unit-economics. Calculate customer acquisition cost, lifetime value, the lifetime-value-to-acquisition-cost ratio, and acquisition-cost payback. Use formulas linked to the input cells, explain the assumptions, and give a short interpretation. Preserve the inputs and reference sheets.
+Type the @ name in Excel, select the skill, then paste the rest of the request. If you see only plain text, select the skill again.
 
-2. Open quarterly-sales.xlsx and select raw_sales.
-@variance-analysis Compare total Revenue in Q2 2026 with Q1 2026 using the raw_sales table. Show the two totals, the dollar change and the percentage change from Q1. Break down the dollar change by Region and check that the regional changes add to the overall change. Preserve the source. Separate what we can calculate from any explanations we would have to investigate.
+1. A single question about a forecast. Try this on sales-report.xlsx to see how Copilot handles a missing projection.
+What are the projected sales for next year? Show me where you found this figure in the workbook.
+
+2. Unit economics. Start a new chat in a blank workbook.
+@unit-economics Before making any changes, explain how you would find the cost of acquiring a first-time paying customer. Which figures would you need? What would you ask me about customers who come back? Reply in chat only, in three sentences.
+
+3. Select unit-economics again in the same chat.
+@unit-economics Birch starts June with 3,000 paid accounts and ends with 3,400 after 120 cancellations. All sign-ups are new or returning customers. We spent $150,000 on acquisition. Can you calculate the cost per first-time customer? Ask for any missing information. Reply in chat only, in three sentences.
+
+4. Follow up in the same chat.
+Of the 520 sign-ups, 20 are returning customers. The $150,000 excludes win-back spending. Recalculate the cost per first-time customer and show your work in one sentence.
+
+5. Brand lookup. Open Summary in a copy of sales-report.xlsx after setting up Birch Systems.
+@brandkit Before changing anything, find the Birch Systems brand kit. List its colors and fonts and tell me where you found them. If you can’t find it, stop and ask me. Reply in chat only.
+
+6. Formatting. After checking the palette, select Allow editing and choose brandkit again.
+@brandkit Apply the Birch Systems brand kit to Summary only. Use Aptos Bold for the title and headings, the dark color for headers and teal for the regional chart. Place the logo on white above the chart. Keep every row, value and formula intact. If the kit is missing, stop and ask me.
+
+7. Chart. Use a fresh copy of sales-report.xlsx with Allow editing. If chart-design is available, you can select it first.
+On a new sheet, show total revenue by region as a horizontal bar chart. Use Summary!A5:A8 and F5:F8. Put the highest revenue at the top. Leave the source table in its original order and exclude the Total row.
+
+8. Variance. Start a new chat in the sales report. Choose variance-analysis if available.
+@variance-analysis Compare Q3 revenue with Q2. Show the dollar change by region and the total in a two-column table. Using Raw Data and Prices, explain in one sentence whether prices or units sold account for the change. Reply in chat only.
