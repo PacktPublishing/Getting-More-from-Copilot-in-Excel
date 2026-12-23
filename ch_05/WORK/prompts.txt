@@ -1,0 +1,27 @@
+Chapter 5. Creating and recording reusable skills
+
+During recording in skill-recorder-practice.xlsx, use this formula in G5:
+=[@Ordered]-[@Shipped]-[@Cancelled]
+
+Paste the following six lines into H5:H10, one per row:
+Who needs to approve the replacement labels?
+No follow-up needed.
+When is the agreed remaining delivery?
+What is holding this order? Context not documented.
+Has the Friday pickup been confirmed?
+No follow-up needed.
+
+1. After you stop recording the examples on Orders, tell Copilot what to save.
+Call the skill net-order-review. Keep the Open units formula live. Subtract cancellations. Ask me to check any negative balance. For zero, enter No follow-up needed. For a positive balance, write one question based on the current Context. Identify missing information. Don't assume an order is late. Preserve the table and source data. Update the two review columns if they already exist.
+
+2. Run the edited practice copy of the recorded skill.
+@open-order-questions Review tblOrders on Orders. Refresh the two review columns in place and report total open units.
+
+3. After changing Delta, repeat the request. Use it again for the negative-balance test.
+@open-order-questions Review tblOrders on Orders. Refresh the two review columns in place and report total open units.
+
+4. Use budget-questions on P&L Variance. Repeat in a new chat after editing the cutoff.
+@budget-questions Which operating expenses on P&L Variance should we discuss at the budget meeting?
+
+5. Use the supplied variance-commentary skill with Allow editing.
+Run @variance-commentary on P&L Variance. Use the installed skill and the current values, preserve the source sheet, and put the analysis on a new Variance Review sheet. Confirm that you can read the skill before proceeding.
