@@ -1,20 +1,35 @@
 Chapter 5. Creating and recording reusable skills
 
-1. Record the regional report in a working copy of sales-briefing-practice.xlsx.
-After Stop, use this request in the recording chat.
+1. Record the regional report in a OneDrive copy of sales-briefing-practice.xlsx.
+Select Stop and wait for the draft. Leave the first card unsaved. Send the following request in the same recording chat.
 
-Draft a skill named sales-briefing from this recording. Use tblSales in the current workbook. Create Briefing with a PivotTable at A3. Sum Net Sales by Region, sort largest first and apply a green Top 1 rule to the regional amounts only. Put a horizontal bar chart below it, largest bar first. Hide the field buttons, legend and gridlines. Put the title in A1 and report the leader, its sales and its share of the total in A2. Recalculate from the current data and preserve Sales.
+Revise only the unsaved skill draft from my recording. Do not edit the workbook or run the skill. Use Skill Builder to show a new Save skill card named sales-briefing with just SKILL.md. Write plain-language instructions, with no scripts or code files. Keep the recorded regional PivotTable at A3 on Briefing, the descending sort, the green Top 1 rule excluding Grand Total and the horizontal bar chart at A9 with the largest bar first. Hide the field buttons, legend, chart title and gridlines. Keep the bold title in A1 and the sentence about the leader’s sales and share in A2. Recalculate from tblSales on Sales each time. Preserve Sales.
 
-2. Edit sales-briefing/SKILL.md in OneDrive as described in the chapter.
-The sales-briefing folder in the download contains the complete edited version.
-Save, refresh Custom skills, and open a fresh copy of sales-briefing-practice.xlsx for each question.
-Choose Allow editing. Select the named skill from the @ menu, then type the question.
+On the latest card, check that the name is sales-briefing and the only file is SKILL.md. Review it using Show details, then choose Save skill.
+
+2. Edit the recorded sales-briefing/SKILL.md in OneDrive.
+Keep the name. Replace the description line in the YAML front matter with this line.
+
+description: Build a quarterly net sales report in Excel for a regional ranking or a monthly trend.
+
+In the body, replace the steps that always rank regions with the following text. Keep the shared layout, source table and total check. Look for repeated regional instructions in the rest of the file, including the checks and output description.
+
+If the question is ambiguous, ask whether to rank regions or show the trend by month before editing.
+
+## Choose the comparison
+- For a regional ranking, put Region in Rows. Sort by Sum of Net Sales, largest first. Apply a native Top 1 conditional formatting rule with light green fill and dark green text to the regional amounts only. Use a horizontal clustered bar chart with the largest bar at the top. State the leader's name, amount and share of total sales.
+- For a trend, put Month in Rows. Keep the YYYY-MM labels in chronological order. Leave the amounts unhighlighted. Use a line chart with markers. State the change from the first to the last month in dollars and percent. Omit the percentage if the first amount is zero.
+
+Save SKILL.md and refresh Custom skills in Excel. The sales-briefing folder in this download contains a completed example for comparison.
+
+3. Replay the same skill in a fresh OneDrive copy of sales-briefing-practice.xlsx for each question.
+Start a new chat with Allow editing. Type @ and select sales-briefing under Plugins. Check for the icon and underlined name, then copy just the question that follows it.
 
 @sales-briefing Which region led Q1 2026 net sales? Build the briefing.
 
 @sales-briefing How did net sales change from January to March 2026? Build the briefing.
 
-3. Use the skill you wrote from scratch on P&L Variance in copilot-skills.xlsx.
+4. Use the skill you wrote from scratch on P&L Variance in copilot-skills.xlsx.
 Save the OneDrive working copy, select C11, and start a new chat.
 Choose Allow editing and select budget-questions from the @ menu.
 
