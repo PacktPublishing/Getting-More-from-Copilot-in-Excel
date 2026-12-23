@@ -9,3 +9,5 @@ Start with working copies of [coffee-sales.xlsx](coffee-sales.xlsx) and [review-
 If Copilot cannot read the workbook, save a working copy to OneDrive or SharePoint and reopen it. For the two regional comparisons in Chat only, you can also paste Data!A1:F68 with each question. Use a workbook Copilot can edit for the later reporting exercises.
 
 Check that June revenue totals $358,268 and the Southeast accounts for $121,636. Your wording and layout may differ from the chapter.
+
+The [dynamic expense review](../ch_04/dynamic-rules-expense-review.xlsx) is a separate example of workbook rules. Its [two requests](../ch_04/prompts.txt) use the threshold on Control. Try 1000, then 2500, and compare the selected expenses.
