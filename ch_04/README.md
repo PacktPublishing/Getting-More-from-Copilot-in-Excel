@@ -1,6 +1,6 @@
 # Chapter 4. Using built-in skills in Copilot for Excel
 
-Start with [the Chapter 4 guide](premade-skills/) for the [eight prompts](premade-skills/prompts.txt), [sales report](premade-skills/sales-report.xlsx) and [Birch Systems kit](premade-skills/birch-systems/).
+Start with [the Chapter 4 guide](premade-skills/) for [Birch Acquisition.xlsx](premade-skills/Birch%20Acquisition.xlsx), the [prompts](premade-skills/prompts.txt), [sales report](premade-skills/sales-report.xlsx) and [Birch Systems kit](premade-skills/birch-systems/).
 
 ## Workbook rules example
 
