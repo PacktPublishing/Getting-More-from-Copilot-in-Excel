@@ -1,27 +1,21 @@
 Chapter 5. Creating and recording reusable skills
 
-During recording in skill-recorder-practice.xlsx, use this formula in G5:
-=[@Ordered]-[@Shipped]-[@Cancelled]
+1. Record the regional report in a working copy of sales-briefing-practice.xlsx.
+After Stop, use this request in the recording chat.
 
-Paste the following six lines into H5:H10, one per row:
-Who needs to approve the replacement labels?
-No follow-up needed.
-When is the agreed remaining delivery?
-What is holding this order? Context not documented.
-Has the Friday pickup been confirmed?
-No follow-up needed.
+Draft a skill named sales-briefing from this recording. Use tblSales in the current workbook. Create Briefing with a PivotTable at A3. Sum Net Sales by Region, sort largest first and apply a green Top 1 rule to the regional amounts only. Put a horizontal bar chart below it, largest bar first. Hide the field buttons, legend and gridlines. Put the title in A1 and report the leader, its sales and its share of the total in A2. Recalculate from the current data and preserve Sales.
 
-1. After you stop recording the examples on Orders, tell Copilot what to save.
-Call the skill net-order-review. Keep the Open units formula live. Subtract cancellations. Ask me to check any negative balance. For zero, enter No follow-up needed. For a positive balance, write one question based on the current Context. Identify missing information. Don't assume an order is late. Preserve the table and source data. Update the two review columns if they already exist.
+2. Edit sales-briefing/SKILL.md in OneDrive as described in the chapter.
+The sales-briefing folder in the download contains the complete edited version.
+Save, refresh Custom skills, and open a fresh copy of sales-briefing-practice.xlsx for each question.
+Choose Allow editing. Select the named skill from the @ menu, then type the question.
 
-2. Run the edited practice copy of the recorded skill.
-@open-order-questions Review tblOrders on Orders. Refresh the two review columns in place and report total open units.
+@sales-briefing Which region led Q1 2026 net sales? Build the briefing.
 
-3. After changing Delta, repeat the request. Use it again for the negative-balance test.
-@open-order-questions Review tblOrders on Orders. Refresh the two review columns in place and report total open units.
+@sales-briefing How did net sales change from January to March 2026? Build the briefing.
 
-4. Use budget-questions on P&L Variance. Repeat in a new chat after editing the cutoff.
-@budget-questions Which operating expenses on P&L Variance should we discuss at the budget meeting?
+3. Use the skill you wrote from scratch on P&L Variance in copilot-skills.xlsx.
+Save the OneDrive working copy, select C11, and start a new chat.
+Choose Allow editing and select budget-questions from the @ menu.
 
-5. Use the supplied variance-commentary skill with Allow editing.
-Run @variance-commentary on P&L Variance. Use the installed skill and the current values, preserve the source sheet, and put the analysis on a new Variance Review sheet. Confirm that you can read the skill before proceeding.
+@budget-questions Which operating expenses on P&L Variance should we discuss at the budget meeting? Reply in chat and leave the workbook unchanged.
