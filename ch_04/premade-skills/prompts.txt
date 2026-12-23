@@ -2,17 +2,20 @@ Chapter 4. Using built-in skills in Copilot for Excel
 
 Type the @ name in Excel, select the skill, then paste the rest of the request. If you see only plain text, select the skill again.
 
-1. A single question about a forecast. Try this on sales-report.xlsx to see how Copilot handles a missing projection.
-What are the projected sales for next year? Show me where you found this figure in the workbook.
+1. Open Birch Acquisition.xlsx and select Campaigns. Try this ordinary prompt in a new chat.
+How many paid accounts does Search expect to have at the end of June? Give the cell reference.
 
-2. Unit economics. Start a new chat in a blank workbook.
+2. Start a new chat. Type @unit and select unit-economics.
 @unit-economics Before making any changes, explain how you would find the cost of acquiring a first-time paying customer. Which figures would you need? What would you ask me about customers who come back? Reply in chat only, in three sentences.
 
-3. Select unit-economics again in the same chat.
-@unit-economics Birch starts June with 3,000 paid accounts and ends with 3,400 after 120 cancellations. All sign-ups are new or returning customers. We spent $150,000 on acquisition. Can you calculate the cost per first-time customer? Ask for any missing information. Reply in chat only, in three sentences.
+3. Select unit-economics again with Campaigns open.
+@unit-economics Compare Search and Partners on Campaigns. What does each expect to spend per first-time paying customer in June? Show your arithmetic and ask for any missing figures. Reply in chat only, in three sentences.
 
-4. Follow up in the same chat.
-Of the 520 sign-ups, 20 are returning customers. The $150,000 excludes win-back spending. Recalculate the cost per first-time customer and show your work in one sentence.
+4. Reply in the same chat. Leave D9 blank.
+Search expects 20 returning accounts in June. All partner fees and new payers are for June. Show spend, first-time customers and cost per first-time customer for both campaigns in a compact table. Reply in chat only.
+
+4a. If the table is too wide, follow up in the same chat.
+Put Search and Partners across the top. Use three rows labeled Spend, New and Cost. Show only the table in chat.
 
 5. Brand lookup. Open Summary in a copy of sales-report.xlsx after setting up Birch Systems.
 @brandkit Before changing anything, find the Birch Systems brand kit. List its colors and fonts and tell me where you found them. If you can’t find it, stop and ask me. Reply in chat only.

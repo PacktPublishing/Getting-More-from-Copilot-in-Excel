@@ -1,16 +1,22 @@
 # Chapter 4. Using built-in skills in Copilot for Excel
 
-Start with [the chapter prompts](prompts.txt). Work in copies of the files. When a prompt starts with @, type the skill name in Excel, select the matching entry and paste the remaining text. Skill availability varies by account.
+Open a copy of [Birch Acquisition.xlsx](Birch%20Acquisition.xlsx) and select **Campaigns**. Birch Systems, its brand and the campaign figures are fictional. The [prompts](prompts.txt) follow the chapter in order. Type the @ name in Excel, select the matching skill and paste the remaining text. If a skill is missing, try the request in plain language and check the result.
 
-## Review the Birch Systems proposal
+## Compare two campaigns
 
-The opening question illustrates a single lookup. The [2025 sales report](sales-report.xlsx) contains historical sales only. If you try the question there, check whether Copilot points out the missing forecast.
+Use prompts 1–4 on [these two layouts](figures/campaigns.png). Leave the amber cell blank. Supply the missing count in chat only after Copilot has had a chance to ask for it. Prompt 4a makes a wide table easier to read.
 
-For prompts 2–4, open a blank workbook and keep the same chat. Compare the [Birch forecast](figures/figure-4-3-birch-forecast.png) with [Copilot’s response](figures/figure-4-4-unit-economics.png). June sign-ups total 3,400 − 3,000 + 120 = 520. Excluding 20 returning customers leaves 500 first-time customers. Dividing $150,000 by 500 gives $300 each.
+| June forecast | Search | Partners |
+| --- | ---: | ---: |
+| Acquisition spending | $150,000 | $87,000 |
+| First-time payers | 500 | 300 |
+| Cost per first-time payer | $300 | $290 |
+
+Check [the answer](figures/campaign-costs.png) in spare cells. For Search, use `=D10*1000/(D7-D6+D8-20)`. The 20 returning accounts come from prompt 4. For Partners, use `=SUM(H6:H8)/SUM(G6:G8)`. Dividing Search spending by all 520 sign-ups would give about $288 and reverse the ranking.
 
 ## Format the report
 
-Download [birch-systems.zip](birch-systems.zip), extract it and follow the [setup guide](birch-systems/README.md). Open [sales-report.xlsx](sales-report.xlsx), select Summary and use prompts 5 and 6. If Brand Kits is unavailable, open the [formatted example](sales-report-birch.xlsx) alongside the original. Compare the [original chart](figures/figure-4-5-sales-summary.png) with the [Birch chart](figures/figure-4-6-branded-sales-summary.png).
+Download [birch-systems.zip](birch-systems.zip), extract it and follow the [setup guide](birch-systems/README.md). Check the [three swatches in one palette](figures/birch-palette.png). Open [sales-report.xlsx](sales-report.xlsx), select Summary and use prompts 5 and 6. If Brand Kits is unavailable, open the [formatted example](sales-report-birch.xlsx) alongside the original. Compare the [original chart](figures/sales-summary.png) with the [Birch chart](figures/branded-sales-summary.png).
 
 Check the formulas behind the numbers. F8 should still sum the West’s four quarters to $375,158. F9 should total $1,212,692. Enterprise Plan should be the last product in row 15.
 
@@ -18,7 +24,7 @@ Check the formulas behind the numbers. F8 should still sum the West’s four qua
 
 For prompts 7 and 8, return to a clean copy of [sales-report.xlsx](sales-report.xlsx). Use Allow editing for the chart. The [ranked bars](figures/regional-chart.png) start with West. The source table still starts with Northeast. You can give the chart instructions directly if chart-design is unavailable.
 
-Start a new chat for [Variance Analysis](figures/figure-4-7-variance-analysis.png). Q3 revenue of $320,757 less Q2 revenue of $292,415 gives a $28,342 increase. The Northeast contributed $12,503, the Southeast $8,391, the Midwest $5,938 and the West $1,510. The price list has one price per product across both quarters. Check the change in units for each product before drawing conclusions about actual selling prices.
+Start a new chat for [Variance Analysis](figures/variance-analysis.png). Q3 revenue of $320,757 less Q2 revenue of $292,415 gives a $28,342 increase. The Northeast contributed $12,503, the Southeast $8,391, the Midwest $5,938 and the West $1,510. The price list has one price per product across both quarters. Check the change in units for each product before drawing conclusions about actual selling prices.
 
 ## Additional practice
 
